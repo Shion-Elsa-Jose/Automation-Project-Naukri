@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T00:14:58 IST" name="Default suite" finished-at="2025-12-04T00:15:20 IST" duration-ms="22480">
+    <groups>
+    </groups>
+    <test started-at="2025-12-04T00:14:58 IST" name="Default test" finished-at="2025-12-04T00:15:20 IST" duration-ms="22480">
+      <class name="testpkg.NaukriTest">
+        <test-method is-config="true" signature="extentreport()[pri:0, instance:testpkg.NaukriTest@f5958c9]" started-at="2025-12-04T00:14:58 IST" name="extentreport" finished-at="2025-12-04T00:14:58 IST" duration-ms="234" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extentreport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:testpkg.NaukriTest@f5958c9]" started-at="2025-12-04T00:14:58 IST" name="setup" finished-at="2025-12-04T00:15:01 IST" duration-ms="3308" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testlogin()[pri:0, instance:testpkg.NaukriTest@f5958c9]" started-at="2025-12-04T00:15:01 IST" name="testlogin" finished-at="2025-12-04T00:15:20 IST" duration-ms="18886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testlogin -->
+      </class> <!-- testpkg.NaukriTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
